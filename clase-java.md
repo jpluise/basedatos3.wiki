@@ -1,0 +1,16 @@
+                       22/01/2016                                 JAVA 3             
+-CLONAR EL PROYECTO DE LA CLASE PASADA EL QUE SE LLAMA ELEMENTOS-PROGRAMACIÓN.
+-PATRÓN DE DISEÑO (MVC) MODELO(POJO'S), VISTA (JSP), CONTROLADOR (SERVELET).              (ORDENES DE VISTA Y MODEL).
+-Frameworks mvc patrón de diseño.                                                           (AUTENTICACION).
+-REQUERIMIENTOS NECESIDADES DE SW QUE SE VA A DAR POR EL CLIENTE.
+-Mapeo de servelets(multicucurentes).
+-SERVLET SE EJECUTA EN UN SERVIDOR WEB.
+*ACTIVIDAD: SERVLET: SI LO HEREDAS DEBE HABER SOBRE ESCRITO UNO DE LOS SIGUIENTES METODOS:
+SERVICE()--> GENERICO
+DOGET-->CONSULTAS(BUSQUEDAS)
+DOPOST()-->INSERCION/AUTENTICAION.
+DOPUT()-->ACYUALIZAR
+DODELETE()-->BORRAR
+xml en que contexto
+get es inseguro y el post es mas seguro.
+Transaciones
