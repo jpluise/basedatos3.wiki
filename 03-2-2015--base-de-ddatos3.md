@@ -3,7 +3,7 @@ RECREAR LA SECUENCIA Y EL PROCEDIMIENTO GUARDAR_PELICULA
 -PROBAR EL PROCEDIMIENTO  EN EL SQL DEVELOPER
 -PROBARLO DESDE JAVA EN LINEA DE COMANDOS
 -PROBARLO DESDE JAVA EN INTERFAZ DE USUARIO
-https://github.com/curso-basedatos/probar-procediminetos
+https://github.com/curso-basedatos/probar-procedimientos
 driver java desde oracle ojdbc6
 import clases
 PRIMERA TAREA:BLACKBOARD
